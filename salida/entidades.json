@@ -1,0 +1,502 @@
+[
+  {
+    "entidad_id": "corpac",
+    "nombre": "CORPAC",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-san-francisco",
+    "nombre": "RED DE SALUD SAN FRANCISCO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "programa-conservacion-de-bosques",
+    "nombre": "PROGRAMA CONSERVACIÓN DE BOSQUES",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-carabaya",
+    "nombre": "UGEL CARABAYA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-san-miguel",
+    "nombre": "RED DE SALUD SAN MIGUEL",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-azangaro",
+    "nombre": "UGEL AZÁNGARO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "caja-de-pensiones-militar-policial",
+    "nombre": "CAJA DE PENSIONES MILITAR POLICIAL",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "superintendencia-de-banca-seguros-y-afp",
+    "nombre": "SUPERINTENDENCIA DE BANCA, SEGUROS Y AFP",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "electro-puno",
+    "nombre": "ELECTRO PUNO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-1",
+    "nombre": "UGEL-1",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "sunarp",
+    "nombre": "SUNARP",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-cutervo",
+    "nombre": "UGEL CUTERVO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "sedapal",
+    "nombre": "SEDAPAL",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "programa-nacional-de-centros-juveniles-pronacej",
+    "nombre": "PROGRAMA NACIONAL DE CENTROS JUVENILES PRONACEJ",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-chumbivilcas",
+    "nombre": "UGEL CHUMBIVILCAS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "superintendencia-bienes-estatales-sbn",
+    "nombre": "SUPERINTENDENCIA BIENES ESTATALES(SBN)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-nauta",
+    "nombre": "UGEL NAUTA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "promperu",
+    "nombre": "PROMPERÚ",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "hospital-regional-de-moquegua",
+    "nombre": "HOSPITAL REGIONAL DE MOQUEGUA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-huamalies",
+    "nombre": "RED DE SALUD HUAMALÍES",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-san-antonio-de-putina",
+    "nombre": "UGEL SAN ANTONIO DE PUTINA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ministerio-de-defensa-mindef",
+    "nombre": "MINISTERIO DE DEFENSA(MINDEF)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "hidrandina",
+    "nombre": "HIDRANDINA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "electroperu",
+    "nombre": "ELECTROPERU",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "seal",
+    "nombre": "SEAL",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-ayacucho-norte",
+    "nombre": "RED DE SALUD AYACUCHO NORTE",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-leoncio-prado",
+    "nombre": "RED DE SALUD LEONCIO PRADO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-calca",
+    "nombre": "UGEL CALCA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "universidad-micaela-bastidas",
+    "nombre": "UNIVERSIDAD MICAELA BASTIDAS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "egasa",
+    "nombre": "EGASA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-talara",
+    "nombre": "UGEL TALARA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ositran",
+    "nombre": "OSITRAN",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "hospital-santa-maria-de-cutervo",
+    "nombre": "HOSPITAL SANTA MARÍA DE CUTERVO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ministerio-del-interior-mininter",
+    "nombre": "MINISTERIO DEL INTERIOR (MININTER)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "terrapuerto-ayacucho",
+    "nombre": "TERRAPUERTO AYACUCHO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-maranon",
+    "nombre": "UGEL MARAÑON",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "agencia-compras-fuerzas-armadas",
+    "nombre": "AGENCIA COMPRAS FUERZAS ARMADAS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-7",
+    "nombre": "UGEL-7",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "emusap",
+    "nombre": "EMUSAP",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "fondepes",
+    "nombre": "FONDEPES",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "universidad-jose-maria-arguedas",
+    "nombre": "UNIVERSIDAD JOSÉ MARÍA ARGUEDAS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "banco-central-de-reserva-bcrp",
+    "nombre": "BANCO CENTRAL DE RESERVA(BCRP)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-canete-yauyos",
+    "nombre": "RED DE SALUD CAÑETE YAUYOS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "banco-agropecuario-agrobanco",
+    "nombre": "BANCO AGROPECUARIO - AGROBANCO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ingemmet",
+    "nombre": "INGEMMET",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-paucar-del-sara-sara",
+    "nombre": "UGEL PAUCAR DEL SARA SARA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-16-barranca",
+    "nombre": "UGEL 16 BARRANCA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "centro-vacacional-huampani",
+    "nombre": "CENTRO VACACIONAL HUAMPANI",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "banco-de-la-nacion",
+    "nombre": "BANCO DE LA NACIÓN",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "direccion-de-educacion-dre-lima",
+    "nombre": "DIRECCIÓN DE EDUCACIÓN(DRE)LIMA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-pichari-kimbiri-villa-virgen",
+    "nombre": "UGEL PICHARI KIMBIRI VILLA VIRGEN",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "universidad-de-canete-undc",
+    "nombre": "UNIVERSIDAD DE CAÑETE(UNDC)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "hospital-eleazar-guzman-barron",
+    "nombre": "HOSPITAL ELEAZAR GUZMÁN BARRÓN",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-viru",
+    "nombre": "RED DE SALUD VIRÚ",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "red-de-salud-santiago-de-chuco",
+    "nombre": "RED DE SALUD SANTIAGO DE CHUCO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-pichanaki",
+    "nombre": "UGEL PICHANAKI",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "irtp",
+    "nombre": "IRTP",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "intendencia-nacional-de-bomberos",
+    "nombre": "INTENDENCIA NACIONAL DE BOMBEROS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "conida",
+    "nombre": "CONIDA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "agroideas",
+    "nombre": "AGROIDEAS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "instituto-de-salud-del-nino-insnsb",
+    "nombre": "INSTITUTO DE SALUD DEL NIÑO(INSNSB)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "municipalidad-de-pachacamac",
+    "nombre": "MUNICIPALIDAD DE PACHACÁMAC",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "universidad-diego-quispe-tito",
+    "nombre": "UNIVERSIDAD DIEGO QUISPE TITO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "municipalidad-de-yurua",
+    "nombre": "MUNICIPALIDAD DE YURÚA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "sat-trujillo",
+    "nombre": "SAT TRUJILLO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ministerio-de-salud-minsa",
+    "nombre": "MINISTERIO DE SALUD(MINSA)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ofis",
+    "nombre": "OFIS",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "uicet",
+    "nombre": "UICET",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "peip-escuelas-bicentenario",
+    "nombre": "PEIP ESCUELAS BICENTENARIO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "poder-judicial",
+    "nombre": "PODER JUDICIAL",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "inpe",
+    "nombre": "INPE",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-puerto-bermudez",
+    "nombre": "UGEL PUERTO BERMÚDEZ",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "instituto-ciencias-neurologicas-icn",
+    "nombre": "INSTITUTO CIENCIAS NEUROLÓGICAS(ICN)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "direccion-de-transportes-drtc-ayacucho",
+    "nombre": "DIRECCIÓN DE TRANSPORTES(DRTC) AYACUCHO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "instituto-de-salud-mental-insm",
+    "nombre": "INSTITUTO DE SALUD MENTAL(INSM)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "proinversion",
+    "nombre": "PROINVERSIÓN",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-huancabamba",
+    "nombre": "UGEL HUANCABAMBA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "diresa-moquegua",
+    "nombre": "DIRESA MOQUEGUA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "academia-de-la-magistratura-amag",
+    "nombre": "ACADEMIA DE LA MAGISTRATURA(AMAG)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "minsa-movil",
+    "nombre": "MINSA MÓVIL",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "universidad-de-quillabamba",
+    "nombre": "UNIVERSIDAD DE QUILLABAMBA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ministerio-de-comercio-mincetur",
+    "nombre": "MINISTERIO DE COMERCIO (MINCETUR)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "sanipes",
+    "nombre": "SANIPES",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "programa-mac",
+    "nombre": "PROGRAMA MAC",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "hospital-san-juan-bautista-huaral",
+    "nombre": "HOSPITAL SAN JUAN BAUTISTA HUARAL",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "archivo-general-de-la-nacion-agn",
+    "nombre": "ARCHIVO GENERAL DE LA NACION(AGN)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "unsaac",
+    "nombre": "UNSAAC",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "universidad-agraria-la-molina",
+    "nombre": "UNIVERSIDAD AGRARIA LA MOLINA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ministerio-de-educacion-minedu",
+    "nombre": "MINISTERIO DE EDUCACIÓN(MINEDU)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "prociencia",
+    "nombre": "PROCIENCIA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "instituto-geofisico-igp",
+    "nombre": "INSTITUTO GEOFISICO(IGP)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "migraciones",
+    "nombre": "MIGRACIONES",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "instituto-de-rehabilitacion-inr",
+    "nombre": "INSTITUTO DE REHABILITACIÓN(INR)",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "procuraduria-del-estado",
+    "nombre": "PROCURADURÍA DEL ESTADO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-contumaza",
+    "nombre": "UGEL CONTUMAZÁ",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "agua-tumbes",
+    "nombre": "AGUA TUMBES",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "universidad-de-trujillo",
+    "nombre": "UNIVERSIDAD DE TRUJILLO",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ugel-la-joya",
+    "nombre": "UGEL LA JOYA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "ministerio-publico-fiscalia",
+    "nombre": "MINISTERIO PÚBLICO - FISCALÍA",
+    "fuente": "convocatoriasdetrabajo.com"
+  },
+  {
+    "entidad_id": "municipalidad-de-islay-mollendo",
+    "nombre": "MUNICIPALIDAD DE ISLAY MOLLENDO",
+    "fuente": "convocatoriasdetrabajo.com"
+  }
+]
